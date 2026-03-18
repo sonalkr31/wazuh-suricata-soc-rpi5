@@ -1,0 +1,7 @@
+<group name="suricata_custom,">
+  <rule id="100002" level="13">
+    <if_sid>86600</if_sid>
+    <description>Suricata IDS Alert: $(event_type)</description>
+    <group>ids,suricata_alert,</group>
+  </rule>
+</group>
