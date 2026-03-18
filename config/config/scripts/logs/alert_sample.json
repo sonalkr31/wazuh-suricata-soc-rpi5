@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-03-15T08:25:01.312-0700",
+  "rule": {
+    "level": 13,
+    "description": "Suricata IDS Alert: flow",
+    "id": "100002"
+  },
+  "agent": {
+    "id": "000",
+    "name": "raspberrypi"
+  },
+  "location": "/var/log/suricata/eve.json"
+}
